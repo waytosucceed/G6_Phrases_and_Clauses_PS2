@@ -1,0 +1,35 @@
+{
+  "heading": "G6_Phrases and Clauses(writing)",
+  "topics": [
+    {
+      "heading": "Phrases and Clauses(writing)",
+      "questions": [
+        {
+          "questionNo": 1,
+          "question": "Create a sentence using the word “negotiate.”",
+          "text_area": "",
+          "answer": ["The team had to negotiate with the coach to change the practice time."]
+        },
+        
+        {
+          "questionNo": 2,
+          "question": "Create a sentence using the word “assistance.”",
+          "text_area": "",
+          "answer": ["The elderly man asked for assistance while crossing the busy road."]
+        },
+        {
+          "questionNo": 3,
+          "question": "Create a sentence using the word “frosting.”",
+          "text_area": "",
+          "answer": ["She spread vanilla frosting evenly over the birthday cake."]
+        },
+        {
+          "questionNo": 4,
+          "question": "<b>You have just watched a movie about a young detective in a school.</b><br>Write a short story (100–130 words) about a detective who solves a mystery at school. <br>Include: <ul><li>The problem or mystery </li><li>At least one clue</li> <li>How the detective solves it </li></ul>Make sure your story has a clear beginning, middle, and ending.",
+          "text_area": "",
+          "answer": [""]
+        }
+      ]
+    }
+  ]
+}
